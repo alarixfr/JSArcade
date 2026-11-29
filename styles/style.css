@@ -108,14 +108,10 @@ body::webkit-scrollbar {
 }
 
 .top-games-container {
-  width: 100%;
-  height: 70vh;
   background: green;
 }
 
 .browse-games-container {
-  width: 100%;
-  height: 70vh;
   background: blue;
 }
 
@@ -136,6 +132,8 @@ body::webkit-scrollbar {
 }
 
 .section {
+  width: 100%;
+  height: 70vh;
   display: flex;
   flex-direction: column;
   align-items: center;
@@ -154,6 +152,13 @@ body::webkit-scrollbar {
   justify-content: space-between;
   align-items: center;
   background: cyan;
+}
+
+.section-content-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  width: 90%;
+  gap: 16px;
 }
 
 .game-card {

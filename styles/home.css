@@ -51,7 +51,7 @@ body::webkit-scrollbar {
   margin-right: 2rem;
 }
 
-.navbar-items button {
+.navbar-btn {
   border: 2px solid black;
   padding: 0.2rem 1.2rem 0.2rem 1.2rem;
   font-size: 1.1rem;
@@ -94,7 +94,7 @@ body::webkit-scrollbar {
 .header-btn {
   padding: 0.4rem 0.8rem 0.4rem 0.8rem;
   font-size: 2.2rem;
-  margin-top: 4rem;
+  margin-top: 2rem;
   border-radius: 8px;
 }
 
